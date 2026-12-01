@@ -52,6 +52,10 @@ This project uses CSV spreadsheets and Python scripts to upload entities (like S
 
 Throughout this documentation, the Blue Jay Example Collection is used to help explain our workflow in greater detail. This collection is entirely fictitious and does not represent best archival practices. Instead, the examples were formulated for their ability to clarify data entry and workflows, rather adherence to best practices in DACS or other descriptive practices.
 
+## Related presentations and articles
+
+Clark, J., Diehl, K., & Janowiecki, M. (2026). Spreadsheets of unusual size: Using technology to transform and ingest congressional collection metadata. Journal of Digital Media Management, 14(3), 205–217. https://doi.org/10.69554/jdbq7008
+
 ## Contact us
 
 Have questions or encounter an error? Feel free to get in contact with one of us with the emails provided in our Johns Hopkins profile pages (linked above). We will try to get back with you as quickly as possible!

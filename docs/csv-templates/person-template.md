@@ -17,7 +17,7 @@ For template, go to link and then click "Download raw file" on right upper corne
 
 | publish_person | authority_id                    | source | rules | name_order | prefix | title | primary_name | rest_of_name | suffix | fuller_form    | number | sort_name                         | dates     | dates_of_existence                                                                  | notes                                                                                                                                                                                                                        |
 |----------------|---------------------------------|--------|-------|------------|--------|-------|--------------|--------------|--------|----------------|--------|-----------------------------------|-----------|-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TRUE           | http://viaf.org/viaf/example001 | viaf   | rda   | inverted   |        | Sir   | Azul         | Jay          | Jr.    |                | II     | Azul, Sir Jay Jr. II              |           |                                                                                     | note_type==bioghist;;publish_note==TRUE;;subnote_type==text;;content==Sir Jay Azul Jr. II was born in Portland, Maine. He worked on ornithology projects at seven universities throughout his career.;;publish_subnote==TRUE |
+| TRUE           | http://viaf.org/viaf/example001 | viaf   | rda   | inverted   |        | Sir   | Azul         | Jay          | Jr.    |                | II     | Azul, Sir Jay Jr. II              |           |                                                                                     | note_type==bioghist;;label==Blue Jay Project;;publish_note==TRUE;;subnote_type==text;;content==Sir Jay Azul Jr. II was born in Portland, Maine. He worked on ornithology projects at seven universities throughout his career.;;publish_subnote==TRUE |
 | TRUE           |                                 | local  | rda   | inverted   |        |       | Bleue        | K.C.         |        | Krista Clara |        | Bleue, K.C. (Krista Clara), 1973- | 1973-     |                                                                                     |                                                                                                                                                                                                                              |
 | TRUE           | http://viaf.org/viaf/example002 | viaf   | rda   | inverted   | Mx.    |       | Hayashi      | Asuka        |        |                |        | Hayashi, Mx. Asuka, 1945-2007     | 1945-2007 | date_type_structured==range;;begin_date_expression==1945;;end_date_expression==2007 |                                                                                                                                                                                                                              |
 
@@ -185,7 +185,11 @@ For template, go to link and then click "Download raw file" on right upper corne
                 - mandate
                 - legal_status
                 - structure_or_genealogy
-                - general_context 
+                - general_context
+        - label
+            - ArchivesSpace field equivalent: Label
+            - Required in field: :x: False
+            - Data type: [String](../workflow/2-fill-out-templates.md/#string)
         - publish
             - ArchivesSpace field equivalent: Publish
             - Required in field: :white_check_mark: True

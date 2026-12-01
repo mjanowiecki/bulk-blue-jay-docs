@@ -17,7 +17,7 @@ For template, go to link and then click "Download raw file" on right upper corne
 ## :octicons-light-bulb-16: Example of completed `family.csv`
 | sort_name                     | publish_family | authority_id                          | source | rules | family_name | dates | family_type | location | qualifier | dates_of_existence                                       | notes                                                                                                                                                                 |
 |-------------------------------|----------------|---------------------------------------|--------|-------|-------------|-------|-------------|----------|-----------|----------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Ptak family, 1992- (Maryland) | TRUE           | http://viaf.org/viaf/example00402     | viaf   | rda   | Ptak family | 1992- |             | Maryland |           | date_type_structured==range;;begin_date_expression==1992 | notes_type==bioghist;;publish_note==True;;subnote_Type==text;;content==The Ptak family are known regionally for their donations to conservations and climate efforts. |
+| Ptak family, 1992- (Maryland) | TRUE           | http://viaf.org/viaf/example00402     | viaf   | rda   | Ptak family | 1992- |             | Maryland |           | date_type_structured==range;;begin_date_expression==1992 | notes_type==bioghist;;publish_note==True;;label==Blue Jay Project;;subnote_Type==text;;content==The Ptak family are known regionally for their donations to conservations and climate efforts. |
 | Fugl family                   | TRUE           | https://viaf.org/en/viaf/example01065 | viaf   | aacr  | Fugl family |       |             |          |           |                                                          |                                                                                                                                                                       |
 
 
@@ -161,6 +161,10 @@ For template, go to link and then click "Download raw file" on right upper corne
                 - legal_status
                 - structure_or_genealogy
                 - general_context
+        - label
+            - ArchivesSpace field equivalent: Label
+            - Required in field: :x: False
+            - Data type: [String](../workflow/2-fill-out-templates.md/#string)
         - publish
             - ArchivesSpace field equivalent: Publish
             - Required in field: :white_check_mark: True
